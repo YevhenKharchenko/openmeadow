@@ -53,11 +53,18 @@ html {
 .section-title-wrapper {
   padding-top: 96px;
   padding-bottom: 16px;
+
+  @include media(desktop) {
+  }
+}
+
+.section-title-container {
   display: flex;
   align-items: center;
   gap: 16px;
 
   @include media(desktop) {
+    padding: 0 136px;
   }
 }
 

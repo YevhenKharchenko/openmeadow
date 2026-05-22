@@ -1,5 +1,6 @@
 .header {
-  background: #0d101b;
+  backdrop-filter: blur(5px);
+  background: rgba(21, 24, 28, 0.3);
   padding: 8px 0;
   position: fixed;
   width: 100%;
@@ -18,28 +19,12 @@
 
 .nav {
   display: flex;
-  justify-content: space-between;
+  justify-content: end;
   align-items: center;
   width: 100%;
 
   @include media(desktop) {
-  }
-}
-
-.header-logo-link {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-
-  @include media(desktop) {
-  }
-}
-
-.header-logo-img {
-  min-width: 24px;
-
-  @include media(desktop) {
-    min-width: 32px;
+    justify-content: center;
   }
 }
 
@@ -51,7 +36,7 @@
     align-items: stretch;
     justify-content: end;
     width: 100%;
-    gap: 74px;
+    gap: 64px;
   }
 }
 
@@ -67,11 +52,11 @@
     display: flex;
     justify-content: center;
     align-items: center;
-    font-family: 'Handjet', sans-serif;
-    font-weight: 400;
+    font-family: 'Onest', sans-serif;
+    font-weight: 200;
     font-size: 12px;
     line-height: 1.5;
-    color: #fafafa;
+    color: #e8ecef;
     opacity: 0.8;
     width: 100%;
     max-width: max-content;
@@ -113,9 +98,9 @@
 }
 
 .menu-icon {
-  stroke: #fafafa;
+  stroke: #e8ecef;
 }
 
 .close-icon {
-  stroke: #fafafa;
+  stroke: #e8ecef;
 }
