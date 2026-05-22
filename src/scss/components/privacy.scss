@@ -1,5 +1,5 @@
 .policy-section {
-  background: #0d101b;
+  background: #15181c;
   padding-top: 104px;
   padding-bottom: 40px;
 
@@ -15,13 +15,13 @@
 }
 
 .policy-section h1 {
-  font-family: 'Silkscreen', sans-serif;
+  font-family: 'Bodoni Moda', sans-serif;
   font-weight: 400;
   font-size: 32px;
   line-height: 1;
+  letter-spacing: -0.01em;
   text-transform: uppercase;
-  text-align: center;
-  color: #fafafa;
+  color: #e8ecef;
   margin-bottom: 40px;
 
   @include media(desktop) {
@@ -31,12 +31,12 @@
 }
 
 .policy-section h2 {
-  font-family: 'Handjet', sans-serif;
-  font-weight: 400;
+  font-family: 'Onest', sans-serif;
+  font-weight: 200;
   font-size: 20px;
   line-height: 1.5;
   text-transform: uppercase;
-  color: #bebebe;
+  color: #a4adb8;
   margin-bottom: 16px;
 
   @include media(desktop) {
@@ -44,12 +44,12 @@
 }
 
 .policy-section h3 {
-  font-family: 'Handjet', sans-serif;
-  font-weight: 400;
+  font-family: 'Onest', sans-serif;
+  font-weight: 200;
   font-size: 20px;
   line-height: 1.5;
   text-transform: uppercase;
-  color: #bebebe;
+  color: #a4adb8;
   margin-bottom: 16px;
 
   @include media(desktop) {
@@ -57,11 +57,11 @@
 }
 
 .policy-section p {
-  font-family: 'Handjet', sans-serif;
-  font-weight: 400;
+  font-family: 'Onest', sans-serif;
+  font-weight: 200;
   font-size: 14px;
   line-height: 1.5;
-  color: #fafafa;
+  color: #e8ecef;
   margin-bottom: 16px;
 
   @include media(desktop) {
@@ -69,11 +69,11 @@
 }
 
 .policy-section li {
-  font-family: 'Handjet', sans-serif;
-  font-weight: 400;
+  font-family: 'Onest', sans-serif;
+  font-weight: 200;
   font-size: 14px;
   line-height: 1.5;
-  color: #fafafa;
+  color: #e8ecef;
   margin-bottom: 16px;
 
   @include media(desktop) {
